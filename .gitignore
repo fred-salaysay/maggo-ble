@@ -1,0 +1,9 @@
+# Binaries
+/maggo
+*.exe
+*.test
+*.out
+
+# Captured BLE logs may contain device serials and keys
+logs/
+*.log
